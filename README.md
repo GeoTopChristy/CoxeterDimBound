@@ -5,6 +5,15 @@ for local Coxeter-diagram weights and dimension-bound comparisons.
 The repository is self-contained for these computations. It does not require
 a manuscript, TeX installation, or network connection after dependencies are installed.
 
+## Mathematical proofs
+
+The [detailed proofs for Appendices A-H](https://github.com/GeoTopChristy/CoxeterDimBound-Proofs)
+give the geometric arguments behind the finite checks. The
+[PDF](https://github.com/GeoTopChristy/CoxeterDimBound-Proofs/blob/be8d957500c78d456587a4977d7e92b84082a5f1/Detailed-appendices.pdf)
+and [LaTeX source](https://github.com/GeoTopChristy/CoxeterDimBound-Proofs/blob/be8d957500c78d456587a4977d7e92b84082a5f1/Detailed-appendices.tex)
+refer to [verification revision `e62f75c`](https://github.com/GeoTopChristy/CoxeterDimBound/tree/e62f75c70099f1cfea315871f10e6ac839b3c90f).
+For the corresponding programs and certificates, see the [verification index](second/CHECKS.md).
+
 ## Part III
 
 [Part III](partIII/README.md) contains the verification code, tables,
