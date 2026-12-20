@@ -12,6 +12,9 @@ run only one copy at a time. The inputs are in [partIII/](../partIII/).
 No network connection, TeX installation, or separate data download is
 needed. The two implementations can be run in either order.
 
+The [verification index](CHECKS.md) links each stage to the corresponding
+program or data table and lists the intermediate counts.
+
 ## What the program checks
 
 The workers reconstruct candidate sets, inequalities and branch decisions
