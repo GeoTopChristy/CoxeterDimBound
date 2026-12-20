@@ -43,6 +43,9 @@ def manifest_files():
             continue
         if relative.as_posix() == "SHA256SUMS.json":
             continue
+        # The second verifier generates local traces separate from the supplied inputs.
+        if relative.parts[0] == "second" and path.suffix not in {".py", ".md"}:
+            continue
         if path.suffix in allowed or relative.as_posix() in (".gitignore", ".gitattributes"):
             yield path
 

@@ -13,7 +13,7 @@ def cyclic_bounds():
     assert Q(1,4)<Q(9,32)<Q(1,2)
     assert Q(7,4)/(d[1]-b*b)>Q(3,2)
     # If s>1 the two-step contact is cos(pi/4), forcing
-    # 4/s-2=(-2+8 sqrt(2))/7 of nonintegral trace -4/7.
+    # 4/s-2=(2+8 sqrt(2))/7 of nonintegral trace 4/7.
     assert (Q(4,7)+Q(2,7)*w).l>Z*Q(9,10)
     def height(c):return Q(7,4)/(1+c)
     m5=(1+v)/4;m6=sq(3)/2;m8=sq(2+w)/2

@@ -24,3 +24,10 @@ secrets*.json
 verification/run_logs/
 .DS_Store
 Thumbs.db
+# Local products of the second Part III implementation.
+/second/logs/
+/second/**/*.json
+/second/**/*.jsonl
+/second/**/*.jsonl.gz
+/second/**/*.tsv
+/second/connected/incidences.txt

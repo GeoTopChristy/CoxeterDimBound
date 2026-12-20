@@ -16,6 +16,15 @@ standard library. Run it from the repository root with
 python -B -S partIII/replay24.py
 ~~~
 
+The [second implementation](second/README.md) reconstructs the case
+lists and checks the branching decisions and certificates separately.
+It uses the same published input data. Run it from the repository root
+with CPython 3.12 and the standard library.
+
+~~~sh
+python -B -S second/run.py
+~~~
+
 The requirements and verification commands below apply to Parts I and II.
 
 ## Requirements
