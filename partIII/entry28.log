@@ -1,0 +1,8 @@
+rank 26 [('components', 2135), ('group', 1), ('initial', 10519), ('intervals', 23598), ('raw', 34621), ('short', 3699), ('small', 9790), ('target', 2135)]
+rank 27 [('initial', 4250), ('intervals', 9261), ('raw', 21822), ('short', 1030), ('small', 3479), ('target', 1030)]
+rank 28 [('initial', 1296), ('intervals', 1897), ('raw', 9161), ('short', 388), ('small', 874), ('target', 387), ('triple', 1)]
+A 24 [('conflicts', 2216), ('leaves', 113), ('splits', 112)]
+A 25 [('conflicts', 2336), ('leaves', 105), ('splits', 104)]
+A 26 [('conflicts', 2275), ('leaves', 70), ('splits', 69)]
+A 27 [('conflicts', 2420), ('leaves', 65), ('splits', 64)]
+A 28 [('conflicts', 2527), ('leaves', 59), ('splits', 58)]

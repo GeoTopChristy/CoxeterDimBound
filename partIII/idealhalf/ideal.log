@@ -1,0 +1,10 @@
+E 7 path 2,3/4,1/2,1/4 grid 5/3,5/12,1/3,1/6,1/6,1/12,1/12
+E 8 path 2,1,1/2,1/4 grid 5/3,1/2,5/18,1/6,1/10,3/32,1/15
+Two factors (7, 7) margin 43/800
+Two factors (7, 8) margin 279/1600
+Two factors (8, 8) margin 1/16
+Three factors (7, 7, 7) lower 61/36 upper 147/100 margin 101/450
+Three factors (7, 7, 8) lower 185/128 upper 471/400 margin 857/3200
+Three factors (7, 8, 8) lower 9/8 upper 26/25 margin 17/200
+Three factors (8, 8, 8) lower 1 upper 1 margin 0
+All arithmetic claims passed. The equality case uses positive interior height.

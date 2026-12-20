@@ -1,0 +1,4 @@
+short and E8 [('active', 3719), ('cases', 19927), ('conflicts', 1945), ('forced conflict', 233), ('leaves', 382), ('outside_removed', 109), ('pairs', 7712), ('short', 57), ('splits', 305), ('tangent', 35), ('trees', 77)]
+first [('active', 32121), ('cases', 148357), ('leaves', 16635), ('outside_removed', 3264), ('pairs', 686813), ('splits', 16349), ('tangent', 234), ('trees', 286)]
+tail [('active', 2928), ('cases', 11892), ('leaves', 2839), ('outside_removed', 45), ('pairs', 50065), ('splits', 2812), ('tangent', 22), ('trees', 27)]
+last [('active', 9104), ('cases', 41678), ('forced conflict', 4376), ('interval conflict', 6120), ('leaves', 10767), ('outside_removed', 209), ('pairs', 140391), ('splits', 10666), ('tangent', 206), ('trees', 101)]

@@ -1,0 +1,9 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+B22+A1 15 Counter({'finite': 11, 'ideal2': 4}) [1563, 738, 51, 0]
+B22+a1 44 Counter({'finite': 40, 'half': 4}) [9138, 4314, 277, 0]
+D22+A1 40 Counter({'finite': 17, 'ideal1': 12, 'ideal2': 6, 'spin': 3, 'ideal3': 2}) [3014, 1411, 116, 0]
+D22+a1 55 Counter({'finite': 35, 'spin': 16, 'half': 4}) [12571, 5914, 399, 0]
+23 remaining 37
+B21+A1 17 Counter({'finite': 12, 'ideal2': 5}) [2071, 955, 89, 0]
+D21+A1 53 Counter({'finite': 21, 'ideal1': 13, 'spin': 9, 'ideal2': 7, 'ideal3': 2, 'prior': 1}) [5131, 2371, 221, 0]
+22 remaining 224

@@ -1,0 +1,6 @@
+late 124 428 [('active', 2292), ('added', 120), ('cases', 17824), ('known conflict', 26503), ('leaves', 186), ('outside_removed', 350), ('pairs', 1495), ('splits', 122), ('tangent', 250), ('trees', 124)]
+B23+A1 11
+B23+a1 107
+D23+A1 140
+D23+a1 253
+late 253 80137 [('active', 15624), ('added', 3365), ('cases', 76311), ('known conflict', 2620), ('leaves', 38504), ('outside_removed', 726), ('pairs', 265943), ('parameter conflict', 28259), ('splits', 38268), ('tangent', 506), ('trees', 253)]

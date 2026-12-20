@@ -5,6 +5,19 @@ for local Coxeter-diagram weights and dimension-bound comparisons.
 The repository is self-contained for these computations. It does not require
 a manuscript, TeX installation, or network connection after dependencies are installed.
 
+## Part III
+
+[Part III](partIII/README.md) contains the verification code, tables,
+certificates and expected outputs for the vertex comparisons and the
+dimension reduction. Its independent driver uses CPython 3.12 and the
+standard library. Run it from the repository root with
+
+~~~sh
+python -B -S partIII/replay24.py
+~~~
+
+The requirements and verification commands below apply to Parts I and II.
+
 ## Requirements
 
 The pinned environment was checked with Python 3.9.12. Install its dependencies:

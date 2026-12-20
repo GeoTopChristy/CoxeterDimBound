@@ -1,0 +1,6 @@
+B ['far', 'far', 'second', 'spin']
+D ['far', 'far', 'outside', 'outside', 'second', 'spin', 'spin']
+right simplex, small spheres and both radius-2 contacts checked
+remote D20 center norm squared 1 marks and distances checked
+remote B20 center norm squared 2 marks and distances checked
+468 final rows and orthogonal energies, margin ppb 56776

@@ -1,0 +1,6 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 49 A2 cleared by tree use (label 7, ideal) Counter({(False, False): 24, (False, True): 16, (True, True): 2})
+trees 120 nodes 270 remaining 235
+exterior: 74 types, 888 positions, 197 contact intervals
+22 125 A2 cleared by tree use (label 7, ideal) Counter({(False, False): 72, (False, True): 29, (True, True): 5, (True, False): 2})
+trees 230 nodes 500 remaining 970

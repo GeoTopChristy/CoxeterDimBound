@@ -1,0 +1,6 @@
+late 703 22639 [('active', 32801), ('cases', 128603), ('leaves', 11671), ('outside_removed', 2700), ('pairs', 280512), ('splits', 10968), ('tangent', 250), ('trees', 703)]
+late 184 4890 [('active', 16452), ('cases', 62888), ('leaves', 2537), ('outside_removed', 756), ('pairs', 106479), ('splits', 2353), ('tangent', 198), ('trees', 184)]
+late 56 1474 [('active', 4198), ('cases', 15142), ('leaves', 765), ('outside_removed', 426), ('pairs', 27552), ('splits', 709), ('tangent', 43), ('trees', 56)]
+late 20 11046 [('active', 1832), ('added', 2), ('cases', 7464), ('known conflict', 484), ('leaves', 5531), ('outside_removed', 12), ('pairs', 39085), ('splits', 5513), ('tangent', 17), ('trees', 20)]
+late 60 3226 [('active', 2341), ('cases', 10471), ('forced conflict', 10166), ('known conflict', 3449), ('leaves', 1643), ('outside_removed', 456), ('pairs', 5363), ('splits', 1583), ('tangent', 186), ('trees', 60)]
+late 5 1599 [('active', 467), ('cases', 1721), ('leaves', 802), ('outside_removed', 24), ('pairs', 5571), ('splits', 797), ('tangent', 3), ('trees', 5)]

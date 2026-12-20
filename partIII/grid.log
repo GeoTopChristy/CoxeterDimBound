@@ -1,0 +1,11 @@
+E 8 109 small supports verified
+E 7 41 small supports verified
+88 intervals 3003 lower gap x 1e6 17590
+33 lower gap x 1e6 50105
+31 lower gap x 1e6 249883
+11 lower gap x 1e6 109488
+78 5/6 switch gap x 1e6 7521
+78 8/9 switch gap x 1e6 96040
+78 1 switch gap x 1e6 224743
+22 [('777', 1), ('78', 38), ('88', 31)] remaining without E7,E8 119
+23 [('778', 1), ('78', 22), ('88', 67)] remaining without E7,E8 46

@@ -1,0 +1,37 @@
+OK recursion face_check
+OK recursion algebra
+OK recursion forest_check
+OK idealhalf ideal
+OK idealhalf extension
+OK idealhalf projection
+OK idealhalf algebra
+OK idealhalf path
+OK idealhalf metrics
+OK idealhalf fork
+OK idealhalf near
+OK idealhalf chain
+OK idealhalf frame
+OK idealhalf double
+OK idealhalf determinants
+OK idealhalf forest
+OK idealhalf forest_check
+OK idealhalf fourth
+OK idealhalf third
+OK idealhalf bare
+OK idealhalf empty
+OK idealhalf halfradius
+OK ade blocks
+OK ade targets
+OK ade separate
+OK ade spectrum
+OK ade coverage
+OK ade light
+OK ade whole
+OK ade joined
+OK ade anchor
+OK ade cross
+OK ade scale
+OK ade pinch
+OK ade tail
+Rebuilt and matched 45 TSV files. No remaining labels.
+Matched all 35 direct entry logs, including tail with its nested tests.

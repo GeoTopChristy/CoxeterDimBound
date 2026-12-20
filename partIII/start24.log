@@ -1,0 +1,7 @@
+checked 114 blocks, 181053 nodes
+raw forests independently enumerated 74269
+Counter({'all': 33099, 'low': 12990, 'ordinary': 2810})
+Counter({'all': 32427, 'low': 12951, 'ordinary': 2810})
+Counter({'all': 32427, 'ordinary': 2810, 'low': 1186})
+Counter({'all': 19225, 'ordinary': 1236, 'low': 1127})
+certified Counter({'all': 16724, 'ordinary': 1124, 'low': 844}) 320462 nodes; remaining 2896

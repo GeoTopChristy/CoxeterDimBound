@@ -1,0 +1,15 @@
+D 22 tested 9114 active 48
+n 22 compatible subsets 8 checks 214
+8-high3 4 min energy x 10^9 1000739910
+8-high2 12 min energy x 10^9 1001461311
+12-high3 160 min energy x 10^9 1004710691
+16-high 20 min energy x 10^9 1048700323
+mid 18 min energy x 10^9 1009436499
+D 23 tested 10908 active 50
+n 23 compatible subsets 16 checks 160
+8-high3 8 min energy x 10^9 1014180564
+8-high2 8 min energy x 10^9 1003989037
+12-high3 40 min energy x 10^9 1001971899
+16-high 40 min energy x 10^9 1068525825
+20-high 40 min energy x 10^9 1039770396
+square 24 min energy x 10^9 1013085227

@@ -1,0 +1,13 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 twins 490
+late 650 11240 [('active', 62380), ('cases', 231714), ('leaves', 5945), ('outside_removed', 4254), ('pairs', 385667), ('splits', 5295), ('tangent', 962), ('trees', 650)]
+23 force 277 [('16', 11), ('17', 24), ('low', 4), ('ordinary', 17), ('pure', 157)]
+late 288 4780 [('active', 20007), ('cases', 75757), ('leaves', 2534), ('outside_removed', 1747), ('pairs', 138994), ('splits', 2246), ('tangent', 168), ('trees', 288)]
+23 pair 235
+late 120 270 [('active', 4600), ('cases', 18895), ('leaves', 195), ('outside_removed', 588), ('pairs', 2500), ('splits', 75), ('trees', 120)]
+22 twins 1597
+late 570 10678 [('active', 53382), ('cases', 197279), ('leaves', 5624), ('outside_removed', 3754), ('pairs', 338086), ('splits', 5054), ('tangent', 872), ('trees', 570)]
+22 force 1078 [('16', 21), ('17', 7), ('low', 13), ('ordinary', 46), ('pure', 432)]
+late 707 8009 [('active', 43447), ('cases', 160978), ('leaves', 4358), ('outside_removed', 5484), ('pairs', 170863), ('splits', 3651), ('tangent', 306), ('trees', 707)]
+22 pair 970
+late 230 500 [('active', 9263), ('cases', 36966), ('leaves', 365), ('outside_removed', 1424), ('pairs', 5542), ('splits', 135), ('tangent', 4), ('trees', 230)]

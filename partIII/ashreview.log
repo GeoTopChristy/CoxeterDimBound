@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+22 B21 cumulative [('active', 8099), ('cases', 46103), ('combinations', 25067), ('extra', 936), ('finite', 144), ('first', 66), ('nodes', 31808), ('ordinary', 15073), ('outside_removed', 630), ('pairs', 93105), ('tangent', 420), ('trees', 210)]
+22 D21 cumulative [('active', 15906), ('cases', 88137), ('combinations', 49157), ('extra', 2220), ('finite', 266), ('first', 66), ('nodes', 66369), ('ordinary', 31158), ('outside_removed', 1161), ('pairs', 197291), ('spin', 55), ('tangent', 774), ('trees', 387)]

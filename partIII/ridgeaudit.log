@@ -1,0 +1,27 @@
+through A34 ridge trees 1
+through A35 ridge trees 3
+connected A36 [('conflicts', 2941), ('leaves', 52), ('splits', 51)]
+through A36 ridge trees 5
+connected A37 [('conflicts', 2882), ('leaves', 48), ('splits', 47)]
+through A37 ridge trees 6
+connected A38 [('conflicts', 2920), ('leaves', 49), ('splits', 48)]
+through A38 ridge trees 6
+connected A39 [('conflicts', 2920), ('leaves', 49), ('splits', 48)]
+through A39 ridge trees 6
+through B32 ridge trees 7
+through B33 ridge trees 8
+through B34 ridge trees 13
+through B35 ridge trees 17
+through B36 ridge trees 19
+through B37 ridge trees 21
+through B38 ridge trees 22
+through D27 ridge trees 25
+through D32 ridge trees 29
+through D33 ridge trees 37
+through D34 ridge trees 49
+through D35 ridge trees 64
+through D36 ridge trees 73
+through D37 ridge trees 81
+through D38 ridge trees 84
+ridge per rank [(36, 29), (37, 21), (38, 15), (39, 9)]
+ridge [('active', 14929), ('cases', 62428), ('leaves', 19804), ('outside_removed', 645), ('pairs', 273721), ('splits', 19720), ('tangent', 111), ('trees', 84)]

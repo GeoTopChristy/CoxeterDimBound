@@ -1,0 +1,5 @@
+A 2 m=1 single-label-6 sites [0, 1] two half contacts [(0, 1)]
+A 4 m=1 single-label-6 sites [] two half contacts [(0, 3)]
+A 5 m=1 single-label-6 sites [] two half contacts [(0, 4)]
+low A2 aggregate verified, both alternatives
+additional price trees [('active', 4194), ('cases', 14684), ('conflicts', 59876), ('leaves', 3252), ('splits', 3204), ('trees', 48)]

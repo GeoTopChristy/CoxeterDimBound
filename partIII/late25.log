@@ -1,0 +1,12 @@
+late 62 4518 [('active', 6218), ('cases', 23734), ('leaves', 2290), ('outside_removed', 236), ('pairs', 85752), ('splits', 2228), ('tangent', 80), ('trees', 62)]
+late 18 594 [('active', 1916), ('cases', 7352), ('leaves', 306), ('outside_removed', 220), ('pairs', 20606), ('splits', 288), ('tangent', 38), ('trees', 18)]
+late 36 12798 [('active', 3039), ('added', 10), ('cases', 12544), ('known conflict', 2224), ('leaves', 6407), ('outside_removed', 42), ('pairs', 55435), ('splits', 6381), ('tangent', 29), ('trees', 36)]
+late 21 18885 [('active', 2261), ('cases', 9054), ('leaves', 9453), ('pairs', 52113), ('splits', 9432), ('tangent', 18), ('trees', 21)]
+late 51 7671 [('active', 4078), ('cases', 16267), ('forced conflict', 8396), ('leaves', 3861), ('outside_removed', 173), ('pairs', 61060), ('splits', 3810), ('tangent', 138), ('trees', 51)]
+late 7 119 [('active', 516), ('cases', 1903), ('leaves', 63), ('outside_removed', 75), ('pairs', 3255), ('splits', 56), ('trees', 7)]
+late 37 1193 [('active', 902), ('cases', 6333), ('known conflict', 7958), ('leaves', 615), ('outside_removed', 18), ('pairs', 6183), ('splits', 578), ('tangent', 76), ('trees', 37)]
+finite ['B24', 'A1'] 7
+finite ['B24', 'a1'] 203
+finite ['D24', 'A1'] 282
+finite ['D24', 'a1'] 577
+late 577 110041 [('active', 46020), ('added', 72), ('cases', 217801), ('known conflict', 1442), ('leaves', 55270), ('outside_removed', 203), ('pairs', 670127), ('parameter conflict', 54036), ('splits', 54699), ('tangent', 1154), ('trees', 577)]

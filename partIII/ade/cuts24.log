@@ -1,0 +1,12 @@
+big losses x 8 [39, 43, 47, 63, 67, 83, 87, 91]
+mixed energy x 10^9 floor 1007627417
+mixed energy x 10^9 floor 1024050166
+mixed energy x 10^9 floor 1001989120
+preset [(0,), (0, 0), (), ()] nodes 78
+D21 price 84589928
+D21 price 84858574
+preset [(0,), (), (), (1,)] nodes 12
+D22 price 85099721
+D22+A1+A1 nodes 129
+D16+E8 nodes 41
+terminal counts Counter({'mixed': 4, 'three': 2, 'two': 1})

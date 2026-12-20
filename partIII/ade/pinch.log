@@ -1,0 +1,10 @@
+contacts b,j,k 0 0 0 gap x 10^8 32576537 47464340
+contacts b,j,k 0 1/2 0 gap x 10^8 37715580 41105324
+contacts b,j,k 0 0 1/2 gap x 10^8 -23521663 -20131919
+contacts b,j,k 1/2 0 0 gap x 10^8 56840605 76876833
+contacts b,j,k 1/2 1/2 0 gap x 10^8 36979648 41577290
+contacts b,j,k 1/2 0 1/2 gap x 10^8 742405 5340047
+all simple finite walls of D norm squared 3 in list: 8
+endpoint 1 forced ((), (23,)) energy x 10^8 101838105
+endpoint 1 forced ((), (22,)) energy x 10^8 101838105
+closed 1250 Counter({'eighth': 8, 'quarter': 2, 'endpoint': 2})

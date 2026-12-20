@@ -1,0 +1,9 @@
+rank 25 strict A1 [('a1', 251), ('finite', 15478), ('ideal', 4280), ('multiple', 8)]
+rank 25 [('components', 7105), ('group', 19), ('initial', 23202), ('intervals', 46441), ('raw', 48873), ('short', 12516), ('small', 22756), ('target', 7105)]
+rank 24 strict A1 [('a1', 803), ('finite', 53250), ('ideal', 13353), ('multiple', 7)]
+rank 24 [('components', 21588), ('group', 32), ('initial', 48899), ('intervals', 61090), ('raw', 74269), ('short', 36423), ('small', 48188), ('target', 21588)]
+rank 23 strict A1 [('a1', 1374), ('finite', 81650), ('first', 1343), ('ideal', 23098), ('multiple', 1)]
+rank 23 [('applications', 213138), ('components', 53718), ('group', 43), ('initial', 101338), ('intervals', 62943), ('raw', 126638), ('repeat', 29393), ('short', 89230), ('small', 99277), ('target', 4140)]
+rank 22 strict A1 [('a1', 2665), ('finite', 173382), ('first', 2596), ('ideal', 45061)]
+rank 22 [('applications', 414896), ('components', 102448), ('group', 25), ('initial', 169454), ('intervals', 46293), ('raw', 190796), ('repeat', 61004), ('short', 159922), ('small', 166286), ('target', 8353)]
+all four inputs matched, conditional tables used 1090

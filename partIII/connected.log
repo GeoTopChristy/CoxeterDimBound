@@ -1,0 +1,37 @@
+Basic bounds and separations: OK
+Affine null vectors, finite inverse diagonals and positivity: OK
+B 21 Y1_W2 gap > 26452763 /10^8
+B 21 Y1_W3 gap > 27595629 /10^8
+B 21 Y1_low gap > 24270237 /10^8
+B 21 Y1_pair gap > 25484169 /10^8
+B 21 Y1_unit gap > 13838987 /10^8
+B 21 Y1_sqrt2 gap > 6102500 /10^8
+B 21 Y2_W2 gap > 1911772 /10^8
+B 21 Y2_W3 gap > 4458300 /10^8
+B 21 Y2_low gap > 650395 /10^8
+B 21 Y2_pair gap > 1954903 /10^8
+B 21 unit_L2 gap > 46722112 /10^8
+B 21 unit_R17 gap > 16717922 /10^8
+B 21 unit_R13 gap > 6363816 /10^8
+B 21 sqrt2_R17 gap > 11347149 /10^8
+B 21 sqrt2_R13 gap > 1516488 /10^8
+B 21 sqrt2_L4 gap > 10005990 /10^8
+Forbidden unit contact 11 6 1/4
+Forbidden unit contact 11 4 3/4
+B 22 Y1_W2 gap > 38910216 /10^8
+B 22 Y1_W3 gap > 39846978 /10^8
+B 22 Y1_low gap > 36749896 /10^8
+B 22 Y1_pair gap > 37936782 /10^8
+B 22 Y1_unit gap > 26332662 /10^8
+B 22 Y1_sqrt2 gap > 18602500 /10^8
+B 22 Y2_W2 gap > 14411772 /10^8
+B 22 Y2_W3 gap > 16886100 /10^8
+B 22 Y2_low gap > 13145874 /10^8
+B 22 Y2_pair gap > 14454890 /10^8
+B 22 Y2_unit gap > 1683589 /10^8
+B 22 sqrt2_R18 gap > 22790663 /10^8
+B 22 sqrt2_R14 gap > 13205078 /10^8
+B 22 sqrt2_L4 gap > 21245999 /10^8
+B 22 sqrt2_L8 gap > 14451189 /10^8
+Forbidden unit contact 12 10 -1/2
+Verified 31 variance certificates. Minimum exact gap 1298191/199600200

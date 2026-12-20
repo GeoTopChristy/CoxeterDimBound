@@ -1,0 +1,5 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 lilac 7 [('active', 1714), ('cases', 6796), ('checked shifts', 450), ('combinations', 6543), ('interpolation', 90), ('joint', 251), ('labelled', 117), ('nodes', 3), ('options', 82), ('ordinary', 3), ('outside_removed', 88), ('tangent', 140), ('trees', 3), ('weights', 82)]
+22 lilac 98 [('active', 3708), ('cases', 14020), ('checked shifts', 2682), ('combinations', 14099), ('interpolation', 707), ('joint', 1316), ('labelled', 828), ('nodes', 3), ('options', 432), ('ordinary', 3), ('outside_removed', 178), ('tangent', 477), ('trees', 3), ('weights', 432)]
+23 iris 4 [('active', 952), ('cases', 3193), ('checked shifts', 957), ('combinations', 4041), ('interpolation', 306), ('joint', 629), ('labelled', 108), ('options', 108), ('ordinary chains', 1), ('outside_removed', 78), ('tangent', 177), ('weights', 108)]
+22 iris 79 [('active', 895), ('cases', 3173), ('checked shifts', 1308), ('combinations', 3672), ('interpolation', 469), ('joint', 862), ('labelled', 135), ('options', 135), ('ordinary chains', 20), ('outside_removed', 117), ('tangent', 180), ('weights', 135)]

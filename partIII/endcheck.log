@@ -1,0 +1,91 @@
+recursion face_check checked
+recursion forest_check checked
+recursion algebra checked
+22 fan 186 fifth 141
+22 middle22 141 - 34 = 107
+22 early22 107 - 26 = 81
+22 unit22 81 - 4 = 77
+22 four22 77 - 12 = 65
+22 arms22 65 - 8 = 57
+22 fork22 57 - 6 = 51
+22 lastc22 51 - 5 = 46
+23 fan 129 fifth 89
+23 middle23 89 - 32 = 57
+23 early23 57 - 16 = 41
+23 unit23 41 - 5 = 36
+23 four23 36 - 11 = 25
+23 split23 25 - 9 = 16
+23 seventeen23 16 - 2 = 14
+23 arms23 14 - 4 = 10
+23 eighteen23 10 - 2 = 8
+23 cycle23 8 - 1 = 7
+23 leaf23 7 - 3 = 4
+23 fork23 4 - 2 = 2
+23 lastc23 2 - 2 = 0
+24 cusp last input 130 connected 86 29 5 terminal check close24
+25 cusp last input 50 connected 63 21 4 terminal check opposite25 cone25
+22 forest sizes 5757 2410 1882 1597 1078 970 590 426 403 381 354 305 295 282 226 224 171 161 112 107 98 79 56 2 0
+23 forest sizes 2797 1126 815 490 277 235 165 108 94 87 84 60 52 43 39 37 35 29 26 15 11 7 4 0
+24 forest sizes 2896 871 730 723 503 387 154 62 33 18 8 4 2
+25 forest sizes 829 220 159 156 125 99 82 52 43 32 24 12 4 2
+24 shortend24; 25 shortend25 then spinend25
+nine24 503 verified
+pair24 387 verified
+axis24 387 to 154
+joint24 154 to 62
+link24 62 to 33
+side24 33 to 18
+rays24 18 to 8
+mix24 8 to 4
+four singles to two short cases then 23 last certificates
+22 fourlow 65
+22 armslow 57
+23 fourlow 25
+23 endpair23 16
+23 seventeen23 14
+23 armslow 10
+23 eighteen23 8
+23 refine 1126
+23 together 815
+23 twins 490
+23 force 277
+23 pair 235
+23 tiny / weave 165 108
+23 truss 60
+23 cuff 52
+23 knot 43
+23 hinge 39
+23 pivot 37
+23 anchor 35
+23 span 29
+23 brace 26
+23 sprig 15
+23 gold 11
+23 lilac 7
+23 iris 4
+22 refine 2410
+22 together 1882
+22 twins 1597
+22 force 1078
+22 pair 970
+22 tiny / weave 590 426
+22 truss 305
+22 cuff 295
+22 knot 282
+22 hinge 226
+22 pivot 224
+22 span 171
+22 brace 161
+22 sprig 112
+22 gold 107
+22 lilac 98
+22 iris 79
+grove 56
+elm 2
+oak 0
+shale 25
+reed 17
+flint 12
+vale 6
+crag 6 to 0; also covers all 12 before vale
+inductive dependencies checked through 81; both smaller ranks required

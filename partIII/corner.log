@@ -1,0 +1,8 @@
+First factor: default vertices, inverse diagonal and variance bounds verified
+s <= 1.49: first factor test and B19+G2 verified
+s = 6-2 sqrt(5) or 3/2 verified
+s = 2: 141 joint tests; only B20+A1 at (0,0), both heights 1
+B20+A1: forced far sphere and one tangent vertex verified
+one-factor boxes 1175
+dimension 22 all affine product cases exhausted
+dimension 23 all affine product cases exhausted

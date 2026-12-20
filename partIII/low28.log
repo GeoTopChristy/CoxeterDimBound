@@ -1,0 +1,6 @@
+checked 114 blocks, 181053 nodes
+Counter({'low': 968, 'all': 320, 'ordinary': 8})
+Counter({'low': 551, 'all': 315, 'ordinary': 8})
+Counter({'all': 315, 'low': 194, 'ordinary': 8})
+Counter({'all': 315, 'low': 64, 'ordinary': 8})
+28, low branch 77 tests, 687 nodes, other rows left 323

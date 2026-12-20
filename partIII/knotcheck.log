@@ -1,0 +1,4 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 removed 9 Counter({'a3': 2, 'a2': 2, 'b2': 2, 'i2': 2, 'A1': 1}) trees 27 nodes / old / extra / overlap [11203, 5379, 236, 0] remaining 43
+22 removed 13 Counter({'A3': 2, 'H3': 2, 'a3': 2, 'a2': 2, 'b2': 2, 'i2': 2, 'A1': 1}) trees 31 nodes / old / extra / overlap [20809, 9850, 570, 0] remaining 282
+{'pure rays': 122, 'points': 3891, 'double': 2335, 'tangent': 149, 'mixed rays': 56}

@@ -1,0 +1,4 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 57 removed Counter({'X8': 21, 'F4': 20, 'D8': 12, 'D16': 8, 'd11': 5, 'd10': 3, 'D12': 2, 'B4': 1, 'D17': 1, 'D9': 1, 'E7': 1}) trees 75 nodes 1183 remaining 108
+exterior: 74 types, 888 positions, 197 contact intervals
+22 164 removed Counter({'F4': 74, 'X8': 46, 'D8': 30, 'B5': 28, 'B4': 11, 'd10': 6, 'd11': 4, 'D16': 3, 'D17': 3, 'D9': 3, 'D14': 2, 'E7': 1, 'B6': 1, 'D6': 1, 'd9': 1}) trees 214 nodes 1754 remaining 426

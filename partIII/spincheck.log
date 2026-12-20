@@ -1,0 +1,18 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 collar 94
+late 17 1071 [('active', 1955), ('cases', 7294), ('leaves', 544), ('outside_removed', 149), ('pairs', 35988), ('splits', 527), ('tangent', 37), ('trees', 17)]
+22 collar 403
+late 28 3676 [('active', 3474), ('cases', 12552), ('leaves', 1852), ('outside_removed', 155), ('pairs', 71920), ('splits', 1824), ('tangent', 60), ('trees', 28)]
+D16 cusp 257 additional factor ['D4plus15', 'F4plus0', 'F4plus23']
+rank 16 cases 10 vertices 23 tangent 3 spin 1 floor 713815991
+rank 17 cases 9 vertices 18 tangent 1 spin 2 floor 816831281
+rank 18 cases 5 vertices 15 tangent 0 spin 1 floor 873064676
+rank 19 cases 5 vertices 14 tangent 0 spin 1 floor 886667114
+23 arc 87
+late 7 197 [('active', 829), ('cases', 3065), ('leaves', 102), ('outside_removed', 52), ('pairs', 7829), ('splits', 95), ('tangent', 12), ('trees', 7)]
+23 turn 84
+late 5 143 [('active', 294), ('cases', 1130), ('leaves', 74), ('pairs', 3176), ('splits', 69), ('tangent', 1), ('trees', 5)]
+22 arc 381
+late 22 1212 [('active', 2551), ('cases', 9462), ('leaves', 617), ('outside_removed', 107), ('pairs', 36760), ('splits', 595), ('tangent', 37), ('trees', 22)]
+22 turn 354
+late 30 4288 [('active', 3126), ('cases', 11723), ('leaves', 2159), ('outside_removed', 163), ('pairs', 75618), ('splits', 2129), ('tangent', 38), ('trees', 30)]

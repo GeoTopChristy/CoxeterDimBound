@@ -1,0 +1,4 @@
+25 61 26 Counter({'ordinary': 15, 'idealA1': 10, 'E8': 4, 'isolated': 4, 'idealA2': 3, 'pureA2': 3, 'D9': 1})
+24 105 47 Counter({'ordinary': 31, 'idealA1': 10, 'idealA2': 7, 'pureA2': 7, 'isolated': 5, 'E8': 4, 'D9': 1})
+23 165 81 Counter({'ordinary': 56, 'idealA1': 18, 'idealA2': 9, 'pureA2': 9, 'E8': 7, 'isolated': 7, 'pureD10': 1, 'A9': 1, 'D9': 1})
+22 265 135 Counter({'ordinary': 92, 'idealA1': 34, 'E8': 17, 'idealA2': 10, 'pureA2': 10, 'isolated': 8, 'pureD10': 2, 'A9': 1, 'D9': 1})

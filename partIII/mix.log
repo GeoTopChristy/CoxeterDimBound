@@ -1,0 +1,8 @@
+Tested [(22, 20), (23, 7)] height intervals [(22, 207), (23, 49)]
+Geometric last steps [('B13', 7), ('B9+F4', 5), ('D13', 2), ('F4+F4+F4+A1', 1)]
+B13: Y sphere 3 checked
+B13: Y sphere 7 checked
+B13: Y sphere 8 checked
+D13: ten positions checked
+22 189 remaining, no single E7 or E8
+23 136 remaining, no single E7 or E8

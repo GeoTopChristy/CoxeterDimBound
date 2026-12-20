@@ -1,0 +1,2 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+22 2 [('active', 5984), ('cases', 20553), ('combinations', 22572), ('extra', 16), ('forests', 54), ('nodes', 586), ('ordinary', 304), ('outside_removed', 417), ('pairs', 12032), ('partial', 366), ('positions', 33384), ('tangent', 1606), ('trees', 54), ('two', 15), ('weights', 879)]

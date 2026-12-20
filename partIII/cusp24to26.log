@@ -1,0 +1,21 @@
+Three E8, 115 interval comparisons passed
+B 23 Y1_W2 gap > 51367669 /10^8
+B 23 Y1_W3 gap > 52098328 /10^8
+B 23 Y1_low gap > 49229554 /10^8
+B 23 Y1_pair gap > 50389394 /10^8
+B 23 Y1_unit gap > 38826336 /10^8
+B 23 Y1_sqrt2 gap > 31102500 /10^8
+B 23 Y2_W2 gap > 26911772 /10^8
+B 23 Y2_W3 gap > 29313900 /10^8
+B 23 Y2_low gap > 25641352 /10^8
+B 23 Y2_pair gap > 26954878 /10^8
+B 23 sqrt2_R19 gap > 34193707 /10^8
+B 23 sqrt2_R15 gap > 24815897 /10^8
+B 23 sqrt2_L4 gap > 32454817 /10^8
+B 23 sqrt2_L8 gap > 25819898 /10^8
+Forbidden unit contact 13 10 -1/4
+B23 to B25 and D23,D24
+24 130 [('78', 11), ('88', 1), ('chain', 2), ('four', 1), ('moved8', 2), ('one8', 98), ('pair', 10), ('six', 5)] none open
+25 50 [('78', 3), ('chain', 2), ('four', 1), ('moved8', 1), ('one8', 32), ('pair', 7), ('six', 3), ('triple', 1)] none open
+26 8 [('88', 1), ('chain', 1), ('one8', 5), ('six', 1)] none open
+One-factor boxes 130

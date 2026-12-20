@@ -1,0 +1,6 @@
+angle gaps and inversions checked
+second [('active', 5773), ('cases', 22478), ('forced conflict', 517), ('leaves', 2568), ('outside_removed', 198), ('pairs', 59469), ('splits', 2511), ('tangent', 84), ('trees', 57)]
+third [('active', 5945), ('cases', 23884), ('forced conflict', 3289), ('interval conflict', 165), ('leaves', 9795), ('outside_removed', 128), ('pairs', 114800), ('splits', 9744), ('tangent', 98), ('trees', 51)]
+B26+a1 72
+D26+a1 146
+last [('active', 12391), ('cases', 58405), ('forced conflict', 4074), ('interval conflict', 10401), ('leaves', 10885), ('outside_removed', 218), ('pairs', 168171), ('splits', 10739), ('tangent', 306), ('trees', 146)]

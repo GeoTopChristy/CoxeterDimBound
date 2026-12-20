@@ -1,0 +1,6 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 11 forests, 1965 labelled partitions
+22 49 forests, 30759 labelled partitions
+30 diagrams with Gram and support checks
+23 15 [('extras', 0), ('groupings', 1965), ('no weights', 68), ('splits', 10), ('weights', 45)]
+22 112 [('extras', 18), ('groupings', 30759), ('no weights', 534), ('splits', 45), ('weights', 383)]

@@ -1,0 +1,16 @@
+universal bounds 1090 trees 118222 nodes
+checked 114 blocks, 181053 nodes
+23 raw 126638
+initial Counter({'all': 84813, 'low': 11837, 'ordinary': 4688})
+small Counter({'all': 82752, 'low': 11837, 'ordinary': 4688})
+short Counter({'all': 82752, 'ordinary': 4688, 'low': 1790})
+components Counter({'all': 49242, 'ordinary': 2712, 'low': 1764})
+table Counter({'all': 3165, 'low': 892, 'ordinary': 83})
+after exception A1 Counter({'all': 2032, 'low': 682, 'ordinary': 83}) remaining 2797
+22 raw 190796
+initial Counter({'all': 156449, 'low': 8439, 'ordinary': 4566})
+small Counter({'all': 153281, 'low': 8439, 'ordinary': 4566})
+short Counter({'all': 153281, 'ordinary': 4566, 'low': 2075})
+components Counter({'all': 96742, 'ordinary': 3642, 'low': 2064})
+table Counter({'all': 6879, 'low': 1275, 'ordinary': 199})
+after exception A1 Counter({'all': 4479, 'low': 1079, 'ordinary': 199}) remaining 5757

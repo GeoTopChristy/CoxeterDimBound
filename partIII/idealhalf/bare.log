@@ -1,0 +1,30 @@
+D 22 tested 9114 active 48
+22 829 subsets 386 extra checks remaining [()]
+short-slope 15 min energy x 10^9 75368613772842624466855
+short 105 min energy x 10^9 1031601624
+A2-8 5 min energy x 10^9 1030168094
+A2-12 50 min energy x 10^9 1040035688
+A2-16 50 min energy x 10^9 1013524318
+initial 741 min energy x 10^9 1001332465
+ring-slope 31 min energy x 10^9 1086540101
+ring 31 min energy x 10^9 1006346737
+E7-slope 4 min energy x 10^9 484767477873008878955585
+E7 4 min energy x 10^9 1024295795
+first 23 min energy x 10^9 1068569007
+E8a-slope 5 min energy x 10^9 1286112379603025290869947
+E8a 5 min energy x 10^9 1049212293
+E8b-slope 5 min energy x 10^9 2014384076
+E8b 5 min energy x 10^9 1068346288
+spin-slope 2 min energy x 10^9 1073589254
+spin 2 min energy x 10^9 1008029602
+spin-unit 36 min energy x 10^9 1011406052
+chamber 2 min energy x 10^9 789282040329103197641896
+repeat-slope 3 min energy x 10^9 1131732237
+repeat 3 min energy x 10^9 1078566185
+D 23 tested 10908 active 50
+23 1102 subsets 170 extra checks remaining []
+initial 1057 min energy x 10^9 1000134703
+short-slope 15 min energy x 10^9 75368613772842624466855
+short 105 min energy x 10^9 1043000916
+first 26 min energy x 10^9 1084507814
+spin-unit 24 min energy x 10^9 1034917384

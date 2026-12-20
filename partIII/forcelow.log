@@ -1,0 +1,4 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 490 Counter({'d10': 49, 'a10': 42, 'D17': 24, 'a9': 19, 'a11': 18, 'd9': 17, 'd11': 16, 'D9': 11, 'D16': 11, 'D12': 3, 'b5': 3}) trees 288 nodes 4780 remaining 277
+exterior: 74 types, 888 positions, 197 contact intervals
+22 1597 Counter({'d10': 114, 'a10': 97, 'D9': 74, 'd9': 51, 'a11': 46, 'a9': 38, 'd11': 36, 'D16': 21, 'D12': 15, 'a8': 9, 'b5': 8, 'D17': 7, 'B6': 3}) trees 707 nodes 8009 remaining 1078

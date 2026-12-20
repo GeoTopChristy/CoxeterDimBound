@@ -1,0 +1,6 @@
+checked 114 blocks, 181053 nodes
+Counter({'low': 7121, 'all': 3292, 'ordinary': 106})
+Counter({'low': 6425, 'all': 3259, 'ordinary': 106})
+Counter({'all': 3259, 'low': 334, 'ordinary': 106})
+Counter({'all': 1797, 'low': 294, 'ordinary': 44})
+certified Counter({'all': 1695, 'low': 282, 'ordinary': 42}) 64841 nodes; remaining 116

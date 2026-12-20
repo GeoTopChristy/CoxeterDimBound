@@ -1,0 +1,5 @@
+full adjacent scan 466 247 183
+triangle checks 365
+full adjacent scan 466 247 183
+{'tests': 28, 'quadratic': 227, 'linear': 150, 'supports': 21, 'first root': 7} remaining 25
+energy exceeds 1.000005

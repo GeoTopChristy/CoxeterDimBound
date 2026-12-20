@@ -1,0 +1,6 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 span 29 [('active', 1349), ('cases', 5160), ('combinations', 5634), ('extra', 115), ('nodes', 1698), ('ordinary', 743), ('outside_removed', 82), ('pairs', 19895), ('tangent', 18), ('trees', 18)]
+23 brace 26 [('active', 250), ('cases', 902), ('combinations', 959), ('extra', 1), ('nodes', 125), ('ordinary', 63), ('outside_removed', 43), ('pairs', 2792), ('selections', 14), ('tangent', 2), ('trees', 3)]
+22 span 171 [('active', 6583), ('cases', 25400), ('combinations', 28191), ('extra', 526), ('nodes', 6180), ('ordinary', 2613), ('outside_removed', 432), ('pairs', 82639), ('tangent', 63), ('trees', 98)]
+22 brace 161 [('active', 871), ('cases', 2911), ('combinations', 3356), ('nodes', 121), ('ordinary', 67), ('outside_removed', 104), ('pairs', 3692), ('selections', 44), ('tangent', 4), ('trees', 13)]
+dual coordinate checks [('double', 1711), ('mixed rays', 67), ('points', 2739), ('pure rays', 116), ('tangent', 133)]

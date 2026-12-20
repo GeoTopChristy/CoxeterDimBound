@@ -1,0 +1,5 @@
+Cusp extensions and exceptional E8 contact bounds verified
+B 22 10 input, certificates 50 tests [('10', 2), ('12', 16), ('14', 7), ('8', 20)] remaining 1
+B 23 7 input, certificates 33 tests [('10', 2), ('12', 10), ('14', 4), ('8', 14)] remaining 1
+D 22 52 input, certificates 265 tests [('10', 7), ('12', 90), ('14', 29), ('8', 104)] remaining 16
+D 23 41 input, certificates 281 tests [('10', 8), ('12', 66), ('14', 26), ('8', 82), ('spin', 66)] remaining 7

@@ -1,0 +1,5 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+starting columns [(10, 'A', 299780000, 428920000), (9, 'D', 172720000, 371570000), (3, 'A', 86400000, 128600000), (1, 'A', 0, 71796000)]
+['D12', 'A1', 'A1'] 129 options
+['D9', 'B5'] 27 options
+22 56 [('A10', 7), ('D9', 15), ('active', 3556), ('cases', 13369), ('combinations', 11688), ('extra', 5), ('nodes', 285), ('ordinary', 150), ('outside_removed', 166), ('pairs', 5198), ('partial', 90), ('positions', 15229), ('tangent', 1037), ('trees', 23), ('weights', 260)]

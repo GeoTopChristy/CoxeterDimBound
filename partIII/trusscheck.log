@@ -1,0 +1,5 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+spin {'D17': 816831281, 'D18': 873064676, 'D19': 886667114, 'D20': 884156818, 'D21': 883187772}
+23 removed 24 Counter({'D19': 4, 'B19': 3, 'B20': 3, 'D14': 3, 'D15': 2, 'D18': 2, 'D20': 2, 'D21': 2, 'B12': 1, 'B13': 1, 'B21': 1}) nodes / old / extra / overlap [3708, 1722, 144, 0] remaining 60
+22 removed 49 Counter({'D15': 14, 'D14': 8, 'B13': 6, 'D18': 4, 'B12': 3, 'B18': 3, 'D12': 3, 'D20': 2, 'B11': 1, 'B19': 1, 'B20': 1, 'D13': 1, 'D17': 1, 'D19': 1}) nodes / old / extra / overlap [5961, 2837, 168, 0] remaining 305
+{'pure rays': 138, 'points': 4052, 'double': 2504, 'tangent': 213, 'mixed rays': 51}

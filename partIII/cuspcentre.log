@@ -1,0 +1,14 @@
+E6 rank 6 variance 8/9
+E6 support intervals 10 residual supports []
+F4 rank 4 variance 1/2
+F4 support intervals 14 residual supports [((0, 4),), ((4, 3),), ((4, 4),)]
+E7 rank 7 variance 3/4
+E7 support intervals 8 residual supports []
+E8 rank 8 variance 1/2
+E8 support intervals 4 residual supports [((3, 3),), ((7, 3),), ((8, 4),)]
+22 [('E6', 24), ('F4', 47)]
+23 [('E6', 14), ('F4', 9)]
+24 [('E6', 5)]
+25 [('E6', 3)]
+26 [('E6', 1)]
+variance [('passed', 455), ('tests', 531)]

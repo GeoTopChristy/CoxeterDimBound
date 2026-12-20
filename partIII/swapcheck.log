@@ -1,0 +1,7 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 small 165 [('choices', 237), ('one', 7), ('swap', 16), ('two', 47)]
+23 weave 108
+late 75 1183 [('active', 5030), ('cases', 17215), ('leaves', 629), ('outside_removed', 334), ('pairs', 27041), ('selections', 460), ('splits', 554), ('tangent', 30), ('trees', 75)]
+22 small 590 [('choices', 570), ('one', 44), ('swap', 35), ('two', 301), ('wide', 3)]
+22 weave 426
+late 214 1754 [('active', 11612), ('cases', 36414), ('leaves', 984), ('outside_removed', 816), ('pairs', 43797), ('selections', 1094), ('splits', 770), ('tangent', 28), ('trees', 214)]

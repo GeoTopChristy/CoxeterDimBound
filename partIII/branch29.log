@@ -1,0 +1,4 @@
+support [('all', 178), ('initial', 457), ('low', 132), ('raw', 3103)]
+A29 [('conflicts', 2624), ('leaves', 60), ('splits', 59)]
+two additional trees 40 nodes
+29 final [('active', 35162), ('cases', 169098), ('forced conflict', 4392), ('interval conflict', 5825), ('leaves', 22371), ('outside_removed', 3492), ('pairs', 632871), ('splits', 21969), ('tangent', 419), ('trees', 402)]

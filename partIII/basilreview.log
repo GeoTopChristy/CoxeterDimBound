@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 finite only 7 [('active', 663), ('cases', 2685), ('combinations', 1957), ('ideal only', 7), ('intervals', 60), ('nodes', 15), ('ordinary', 15), ('outside_removed', 77), ('trees', 15)]
+22 finite only 27 [('active', 2274), ('cases', 9181), ('combinations', 6834), ('extra', 2), ('ideal only', 27), ('intervals', 330), ('nodes', 231), ('ordinary', 138), ('outside_removed', 312), ('pairs', 2728), ('tangent', 12), ('trees', 49)]

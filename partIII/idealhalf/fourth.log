@@ -1,0 +1,22 @@
+D20 five-point distances verified
+D 22 tested 9114 active 48
+n 22 compatible subsets 40 checks 640
+D-high2 20 min energy x 10^9 1014814913
+D-high3 20 min energy x 10^9 1026364940
+A-high 80 min energy x 10^9 1001643902
+8 10 min energy x 10^9 1004477395
+spin 100 min energy x 10^9 1029107301
+12 100 min energy x 10^9 1016277501
+16 100 min energy x 10^9 1006598659
+side0 50 min energy x 10^9 1001976944
+side1 60 min energy x 10^9 1000098354
+side2 100 min energy x 10^9 1003989056
+D 23 tested 10908 active 50
+n 23 compatible subsets 44 checks 462
+D-high2 22 min energy x 10^9 1027319215
+D-high3 22 min energy x 10^9 1039839587
+A-high 88 min energy x 10^9 1013740031
+8 11 min energy x 10^9 1019000763
+12 110 min energy x 10^9 1027651695
+16 110 min energy x 10^9 1017909136
+mid 99 min energy x 10^9 1009116322

@@ -1,0 +1,12 @@
+B22 enumerated 396 listed 73 compatible subsets 14031
+ proofs [('all', 19), ('base', 764), ('integer', 1030), ('keep', 38), ('one', 107), ('split', 927)]
+ survivors 38 [('c3', 19), ('c4', 9), ('c5', 10)]
+B23 enumerated 414 listed 76 compatible subsets 20874
+ proofs [('all', 22), ('base', 612), ('integer', 884), ('keep', 24), ('one', 109), ('split', 766)]
+ survivors 24 [('c3', 13), ('c4', 4), ('c5', 7)]
+D22 enumerated 466 listed 87 compatible subsets 25841
+ proofs [('all', 136), ('base', 928), ('integer', 1346), ('keep', 148), ('one', 109), ('split', 1320)]
+ survivors 148 [('c3', 38), ('c4', 27), ('c5', 52), ('other', 31)]
+D23 enumerated 484 listed 90 compatible subsets 39354
+ proofs [('all', 104), ('base', 951), ('integer', 1330), ('keep', 105), ('one', 116), ('split', 1275)]
+ survivors 105 [('c3', 38), ('c4', 22), ('c5', 41), ('other', 4)]

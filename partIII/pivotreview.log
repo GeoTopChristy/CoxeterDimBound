@@ -1,0 +1,10 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 ['B22', 'A1'] cumulative trees 15
+23 ['B22', 'a1'] cumulative trees 59
+23 ['D22', 'A1'] cumulative trees 99
+23 ['D22', 'a1'] cumulative trees 154
+23 pivot 37 [('active', 9728), ('cases', 46847), ('combinations', 33653), ('extra', 843), ('nodes', 26286), ('ordinary', 12377), ('outside_removed', 422), ('pairs', 153054), ('tangent', 308), ('trees', 154)]
+22 ['B21', 'A1'] cumulative trees 17
+22 ['D21', 'A1'] cumulative trees 70
+22 pivot 224 [('active', 4485), ('cases', 20381), ('combinations', 16472), ('extra', 310), ('nodes', 7202), ('ordinary', 3326), ('outside_removed', 104), ('pairs', 78646), ('tangent', 140), ('trees', 70)]
+raw coordinate checks [('double', 2620), ('mixed rays', 44), ('points', 3890), ('pure rays', 106), ('tangent', 132)]

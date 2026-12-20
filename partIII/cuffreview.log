@@ -1,0 +1,11 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+rank 17 cases 9 vertices 18 tangent 1 spin 2 floor 816831281
+rank 18 cases 5 vertices 15 tangent 0 spin 1 floor 873064676
+rank 19 cases 5 vertices 14 tangent 0 spin 1 floor 886667114
+rank 20 cases 5 vertices 12 tangent 0 spin 1 floor 884156818
+rank 21 cases 5 vertices 14 tangent 0 spin 1 floor 883187772
+23 cuff 52 [('extra', 35), ('nodes', 2899), ('ordinary', 1515), ('outside_removed', 1665), ('pairs', 19488), ('tangent', 438), ('trees', 201)]
+22 cuff 295 [('extra', 84), ('nodes', 6733), ('ordinary', 3434), ('outside_removed', 2064), ('pairs', 36070), ('tangent', 662), ('trees', 303)]
+23 knot 43 [('extra', 236), ('nodes', 11203), ('ordinary', 5379), ('outside_removed', 40), ('pairs', 46234), ('tangent', 28), ('trees', 27)]
+22 knot 282 [('extra', 570), ('nodes', 20809), ('ordinary', 9850), ('outside_removed', 29), ('pairs', 53374), ('tangent', 30), ('trees', 31)]
+raw coordinate checks [('double', 2751), ('mixed rays', 67), ('points', 4346), ('pure rays', 122), ('tangent', 161)]

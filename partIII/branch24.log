@@ -1,0 +1,5 @@
+second [('D12', 120), ('D16', 91), ('D17', 85), ('a10', 339), ('a11', 75), ('all', 750), ('d10', 416), ('d11', 96), ('low', 53)]
+trees 1445 nodes 14755 [('active', 115877), ('cases', 436599), ('leaves', 8100), ('outside_removed', 20861), ('pairs', 485905), ('splits', 6655), ('tangent', 1608), ('trees', 1445)]
+late 83 2681 [('active', 6175), ('cases', 23387), ('forced conflict', 1487), ('leaves', 1382), ('outside_removed', 148), ('pairs', 47932), ('splits', 1299), ('tangent', 167), ('trees', 83)]
+late 109 949 [('active', 4092), ('cases', 20080), ('leaves', 529), ('outside_removed', 1365), ('pairs', 8908), ('splits', 420), ('tangent', 5), ('trees', 109)]
+late 184 352 [('active', 7656), ('cases', 29266), ('leaves', 268), ('outside_removed', 914), ('pairs', 3183), ('splits', 84), ('trees', 184)]

@@ -1,0 +1,18 @@
+two E8, supports and 436 interval tests OK
+ideal 31 5278427 2202 78 pair excluded 7/3
+ideal 32 7668916 1626 66 pair excluded 9/4
+ideal 33 11097503 1158 51 pair excluded 2
+A 32 101 nodes
+B32 enumerated 576 listed 103 compatible subsets 657447
+ proofs [('all', 1), ('base', 283), ('integer', 327), ('one', 16), ('split', 299)]
+ survivors 0 []
+D32 enumerated 646 listed 117 compatible subsets 1253862
+ proofs [('all', 8), ('base', 322), ('integer', 392), ('one', 23), ('split', 352)]
+ survivors 0 []
+A 33 97 nodes
+B33 enumerated 594 listed 106 compatible subsets 965246
+ proofs [('base', 276), ('integer', 322), ('one', 17), ('split', 292)]
+ survivors 0 []
+D33 enumerated 664 listed 120 compatible subsets 1830466
+ proofs [('base', 337), ('integer', 408), ('one', 28), ('split', 364)]
+ survivors 0 []

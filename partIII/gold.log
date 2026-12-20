@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 {'rows': 4, 'weights': 30, 'rows of inequalities': 8053} remaining 11
+22 {'rows': 5, 'weights': 33, 'rows of inequalities': 8353} remaining 107

@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 11 [('active', 1058), ('bounds', 6276), ('cases', 4997), ('combinations', 2553), ('joint', 3360), ('positions', 4020), ('tangent', 56), ('weights', 30)]
+22 107 [('active', 972), ('bounds', 6495), ('cases', 4929), ('combinations', 2323), ('joint', 3432), ('positions', 4125), ('tangent', 56), ('weights', 33)]

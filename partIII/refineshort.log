@@ -1,0 +1,2 @@
+23 short-wall pass only [('active', 9429), ('cases', 44826), ('conflicts', 23761), ('deferred trees', 1925), ('leaves', 1999), ('short', 295), ('splits', 1704), ('trees', 295)] input 2797 conditional output 1126
+22 short-wall pass only [('active', 10677), ('cases', 51320), ('conflicts', 22355), ('deferred trees', 4303), ('leaves', 2261), ('short', 410), ('splits', 1851), ('trees', 410)] input 5757 conditional output 2410

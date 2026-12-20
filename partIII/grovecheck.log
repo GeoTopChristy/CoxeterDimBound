@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+22 {'trees': 23, 'nodes': 285, 'A10': 7, 'D9': 15, 'weights': 260, 'ordinary': 1} remaining 56
+{'partial': 90, 'weights': 260, 'positions': 1176, 'joint': 574, 'tangent': 187}

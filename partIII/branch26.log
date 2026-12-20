@@ -1,0 +1,13 @@
+joint bounds, floor in millionths: 1039530 1020196
+second [('active', 14225), ('cases', 53884), ('forced conflict', 3258), ('leaves', 1519), ('outside_removed', 1429), ('pairs', 70311), ('splits', 1354), ('tangent', 214), ('trees', 165)]
+E8+A1 combined x1e9 floor 333344500
+36 inputs, 10 removed, tree nodes 5 remaining 26
+small [('active', 58), ('cases', 220), ('leaves', 3), ('outside_removed', 2), ('pairs', 111), ('splits', 2), ('trees', 1)]
+large [('active', 3325), ('cases', 13284), ('forced conflict', 566), ('leaves', 6799), ('outside_removed', 56), ('pairs', 76201), ('splits', 6771), ('tangent', 39), ('trees', 28)]
+B24+A1+a1 2
+B25+A1 20
+B25+a1 196
+D24+A1+a1 2
+D25+A1 23
+D25+a1 200
+rays [('active', 34998), ('cases', 170466), ('known conflict', 5454), ('leaves', 26454), ('outside_removed', 669), ('pairs', 442359), ('parameter conflict', 35954), ('splits', 26011), ('tangent', 913), ('trees', 443)]

@@ -1,0 +1,5 @@
+through D4 [('active', 4030), ('cases', 17064), ('conflicts', 8642), ('iterations', 408), ('leaves', 579), ('one_wall', 10990), ('raw', 601), ('splits', 377), ('trees', 202)]
+through X8 [('active', 33519), ('cases', 113049), ('conflicts', 216619), ('iterations', 1319), ('leaves', 8503), ('one_wall', 24360), ('raw', 1301), ('splits', 7857), ('trees', 646)]
+through D12 [('active', 63610), ('cases', 217479), ('conflicts', 685701), ('iterations', 1897), ('leaves', 33582), ('one_wall', 35202), ('raw', 1893), ('splits', 32648), ('trees', 934)]
+all components [('active', 86878), ('cases', 297980), ('conflicts', 1124271), ('iterations', 2209), ('leaves', 59656), ('one_wall', 39412), ('raw', 2661), ('splits', 58566), ('trees', 1090)]
+firstlow component estimates checked 1090 trees 118222 nodes

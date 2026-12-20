@@ -1,0 +1,5 @@
+87 affine types checked
+dimension 22 all 142414 variance 18873 after pair test 1424 disconnected 1422
+by number of E7 or E8 [(0, 119), (1, 1135), (2, 167), (3, 1)]
+dimension 23 all 218587 variance 15957 after pair test 1056 disconnected 1054
+by number of E7 or E8 [(0, 46), (1, 781), (2, 225), (3, 2)]

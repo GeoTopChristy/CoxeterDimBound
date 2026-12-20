@@ -1,0 +1,9 @@
+checked 114 blocks, 181053 nodes
+31 connected A 103
+B31 enumerated 558 listed 100 compatible subsets 448735
+ proofs [('all', 1), ('base', 285), ('integer', 351), ('one', 22), ('split', 307)]
+ survivors 0 []
+D31 enumerated 628 listed 114 compatible subsets 833007
+ proofs [('all', 9), ('base', 341), ('integer', 399), ('one', 19), ('split', 368)]
+ survivors 0 []
+31 216 forests 332 tests 36660 nodes

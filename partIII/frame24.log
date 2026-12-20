@@ -1,0 +1,10 @@
+comparison and derivative identities verified
+left E8: marks, height, distance squared 2
+left D12: marks, five vertices, four leaves, six midpoints
+left D16: marks, five vertices, four leaves, six midpoints
+left D20: marks, five vertices, four leaves, six midpoints
+24 23 right options by step (B,D) [2, 2, 2, 2, 2, 2, 2, 2]
+25 24 right options by step (B,D) [2, 2, 2, 2, 2, 4, 3, 4]
+26 24 right options by step (B,D) [3, 3, 3, 3]
+26 25 right options by step (B,D) [2, 2, 2, 2, 2, 2, 2, 2]
+all right options 65

@@ -1,0 +1,20 @@
+E6 rank 6 variance 8/9
+E7 rank 7 variance 3/4
+E8 rank 8 variance 1/2
+F4 rank 4 variance 1/2
+G2 rank 2 variance 1/3
+models 135
+22 1424 [('4', 47), ('6', 24), ('7 or 78', 301), ('88', 31), ('connected', 2), ('corner', 48), ('one8', 971)]
+23 1056 [('4', 9), ('6', 14), ('7 or 78', 222), ('88', 67), ('connected', 2), ('corner', 23), ('one8', 719)]
+24 747 [('6', 5), ('7 direct', 194), ('7 or 78', 11), ('8 direct', 307), ('88', 1), ('88 direct', 116), ('connected', 2), ('corner', 11), ('one8', 100)]
+25 548 [('6', 3), ('7 direct', 144), ('7 or 78', 3), ('8 direct', 150), ('88', 1), ('88 direct', 204), ('connected', 2), ('corner', 8), ('one8', 33)]
+26 422 [('6', 1), ('7 direct', 106), ('8 direct', 48), ('88', 1), ('88 direct', 260), ('connected', 1), ('one8', 5)]
+27 336 [('7 direct', 49), ('8 direct', 12), ('88', 2), ('88 direct', 272), ('connected', 1)]
+28 234 [('7 direct', 25), ('8 direct', 2), ('88 direct', 207)]
+29 147 [('7 direct', 8), ('8 direct', 1), ('88 direct', 138)]
+30 97 [('7 direct', 5), ('88 direct', 92)]
+31 78 [('88 direct', 78)]
+32 66 [('88 direct', 66)]
+33 51 [('88 direct', 51)]
+34 25 [('88 direct', 25)]
+35 14 [('88 direct', 14)]

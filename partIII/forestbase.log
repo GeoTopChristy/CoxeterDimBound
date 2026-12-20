@@ -1,0 +1,5 @@
+through A39 [('active', 5785), ('cases', 25390), ('conflicts', 225385), ('leaves', 50140), ('shapes', 38), ('splits', 50092), ('trees', 48)]
+through B38 [('active', 11522), ('cases', 45906), ('conflicts', 355504), ('leaves', 67018), ('shapes', 75), ('splits', 66931), ('trees', 87)]
+through D38 [('active', 18095), ('cases', 70231), ('conflicts', 504351), ('leaves', 90567), ('shapes', 110), ('splits', 90442), ('trees', 125)]
+through X8 [('active', 18404), ('cases', 71284), ('conflicts', 505769), ('leaves', 90591), ('shapes', 114), ('splits', 90462), ('trees', 129)]
+all tower trees checked, nodes 181053

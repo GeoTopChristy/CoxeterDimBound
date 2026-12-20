@@ -1,0 +1,9 @@
+dimension 25 [578, 147, 61, 26, 23, 7, 4, 3, 2, 1, 1] surviving cases 1
+  D24+A1
+dimension 24 [736, 264, 105, 47, 42, 15, 6, 6, 4, 4, 4] surviving cases 5
+  D21+A1+A1+A1 D22+A1+A1 D23+A1 D16+E8
+dimension 23 [889, 421, 165, 81, 76, 15, 7, 6, 6, 5, 5] surviving cases 10
+  D20+A1+A1+A1 D21+A1+A1 D14+E8+A1 D22+A1 D21+A2
+dimension 22 [1014, 636, 265, 135, 128, 33, 14, 14, 14, 12, 12] surviving cases 17
+  D16+A1+A1+A1+A1+A1+A1 D17+A1+A1+A1+A1+A1 D16+A2+A1+A1+A1+A1 D17+A2+A1+A1+A1 D19+A1+A1+A1 D16+D4+A1+A1 D20+A1+A1 D16+D5+A1 D13+E8+A1 D21+A1 D20+A2 D16+E6
+All forty-four table inventories checked.

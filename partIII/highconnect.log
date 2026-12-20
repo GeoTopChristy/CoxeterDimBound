@@ -1,0 +1,17 @@
+B 36 pair-wall incidences by size {1: 221, 2: 290, 3: 33} below default 218 listed 115 incompatible from endpoints or angles 995 1267
+B 36 least lower in trillionths 1000051362767 [('cusps', 111), ('leaves', 319), ('moves', 1957), ('splits', 318), ('tangent', 10)]
+D 36 pair-wall incidences by size {1: 251, 2: 325, 3: 35} below default 252 listed 129 incompatible from endpoints or angles 1276 1527
+D 36 least lower in trillionths 1000053972626 [('cusps', 115), ('leaves', 424), ('moves', 2011), ('splits', 423), ('tangent', 10)]
+B 37 pair-wall incidences by size {1: 227, 2: 298, 3: 34} below default 223 listed 118 incompatible from endpoints or angles 1020 1296
+B 37 least lower in trillionths 1000062893473 [('cusps', 114), ('leaves', 274), ('moves', 2066), ('splits', 273), ('tangent', 10)]
+D 37 pair-wall incidences by size {1: 257, 2: 333, 3: 36} below default 257 listed 132 incompatible from endpoints or angles 1301 1557
+D 37 least lower in trillionths 1000120385589 [('cusps', 118), ('leaves', 349), ('moves', 2121), ('splits', 348), ('tangent', 10)]
+B 38 pair-wall incidences by size {1: 233, 2: 306, 3: 35} below default 228 listed 121 incompatible from endpoints or angles 1045 1325
+B 38 least lower in trillionths 1000051721749 [('cusps', 117), ('leaves', 232), ('moves', 2178), ('splits', 231), ('tangent', 10)]
+D 38 pair-wall incidences by size {1: 263, 2: 341, 3: 37} below default 262 listed 135 incompatible from endpoints or angles 1326 1586
+D 38 least lower in trillionths 1000046168082 [('cusps', 121), ('leaves', 319), ('moves', 2234), ('splits', 318), ('tangent', 10)]
+B 39 pair-wall incidences by size {1: 239, 2: 314, 3: 36} below default 233 listed 124 incompatible from endpoints or angles 1070 1354
+B 39 least lower in trillionths 1000058297866 [('cusps', 120), ('leaves', 196), ('moves', 2293), ('splits', 195), ('tangent', 10)]
+D 39 pair-wall incidences by size {1: 269, 2: 349, 3: 38} below default 267 listed 138 incompatible from endpoints or angles 1351 1607
+D 39 least lower in trillionths 1000059768954 [('cusps', 124), ('leaves', 288), ('moves', 2350), ('splits', 287), ('tangent', 10)]
+connected 36-39 [('cusps', 940), ('leaves', 2401), ('moves', 17210), ('splits', 2393), ('tangent', 80)]

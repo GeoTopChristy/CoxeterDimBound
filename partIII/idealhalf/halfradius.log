@@ -1,0 +1,16 @@
+D14 projection distances verified
+D 22 tested 9114 active 48
+n 22 compatible subsets 2 checks 4752
+14-large 1440 min energy x 10^9 1007102756
+14-middle 720 min energy x 10^9 1000708440
+16-large 1440 min energy x 10^9 1005053676
+16-double 144 min energy x 10^9 1009345713
+mid-seven 1008 min energy x 10^9 1000876016
+D 23 tested 10908 active 50
+n 23 compatible subsets 4 checks 13536
+14-large 2880 min energy x 10^9 1000617196
+14-spin 2880 min energy x 10^9 1010835642
+16-large 2880 min energy x 10^9 1010468226
+16-double 288 min energy x 10^9 1012557914
+20-large 2880 min energy x 10^9 1009830557
+square 1728 min energy x 10^9 1004163340

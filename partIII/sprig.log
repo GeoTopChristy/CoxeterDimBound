@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 {'rows': 11, 'partitions_with_data': 1965, 'subcases': 54, 'weights': 45, 'extra': 0, 'direct': 68, 'splits': 10} remaining 15
+22 {'rows': 49, 'partitions_with_data': 30759, 'subcases': 581, 'weights': 383, 'extra': 18, 'direct': 534, 'splits': 45} remaining 112

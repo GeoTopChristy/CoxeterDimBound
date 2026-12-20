@@ -1,0 +1,12 @@
+b,j,k 0 0 0 gap x 10^8 25446712 41277235
+b,j,k 0 1/2 0 gap x 10^8 30625566 35747135
+b,j,k 0 0 1/2 gap x 10^8 -29322328 -24200759
+corner h x 10^5 floor 755554 row x 1000 391 664 798
+b,j,k 1/2 0 0 gap x 10^8 49664697 71596634
+b,j,k 1/2 1/2 0 gap x 10^8 29843551 37004504
+corner h x 10^5 floor 842397 row x 1000 437 599 714
+b,j,k 1/2 0 1/2 gap x 10^8 -5104343 2056610
+simple finite walls of D norm squared 23/8: 4
+first two directions ((), (22,)) energy x 10^8 100519841
+first two directions ((), (21,)) energy x 10^8 100519841
+closed 1030 Counter({'quarter': 3, 'updated': 2, 'endpoint': 2})

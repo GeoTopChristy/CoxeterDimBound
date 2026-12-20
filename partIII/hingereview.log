@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+late 17 663 [('active', 751), ('cases', 3096), ('combinations', 2953), ('leaves', 340), ('outside_removed', 112), ('pairs', 7511), ('splits', 323), ('tangent', 3), ('trees', 17)]
+late 146 1996 [('active', 5190), ('cases', 20797), ('combinations', 15853), ('leaves', 1071), ('outside_removed', 520), ('pairs', 24740), ('splits', 925), ('tangent', 11), ('trees', 146)]

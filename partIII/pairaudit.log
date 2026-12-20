@@ -1,0 +1,12 @@
+E8 rank 8 variance 1/2
+fixed 1 reference 2657/1000 margins x1e9 floor [221028121, 285051479, 335563863, 592451298, 390951933]
+fixed 5/6 reference 8471/3000 margins x1e9 floor [31845919, 81985740, 149518909, 367295946, 207226926]
+fixed 1/2 reference 3/2 margins x1e9 floor [18219539, 121256129, 90692646, 747944510, 195230677]
+fixed 3/4 reference 2907/1000 margins x1e9 floor [56710978, 257211069, 115574051]
+fixed >=3/4, tangents for both reference bounds OK
+22 two or more E8, input rows 31 minimum other variance 3/4
+23 two or more E8, input rows 67 minimum other variance 5/6
+24 two or more E8, input rows 1 minimum other variance 3/4
+25 two or more E8, input rows 1 minimum other variance 1/2
+26 two or more E8, input rows 1 minimum other variance 3/4
+27 two or more E8, input rows 2 minimum other variance 5/6

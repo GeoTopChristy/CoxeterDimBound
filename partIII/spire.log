@@ -1,0 +1,25 @@
+I, H, E8 and exterior constants OK
+ideal 34 15979065 869 25 triple excluded 9/4
+ideal 35 22919711 689 14 triple excluded 7/3
+ideal 36 32727463 540 10 triple excluded 41/16
+ideal 37 46561211 392 13 triple excluded 5/2
+ideal 38 65971058 262 8 triple excluded 11/4
+ideal 39 93147224 181 4 triple excluded 17/6
+A 34 99 nodes
+B 34 109 supports 442 leaves
+D 34 123 supports 554 leaves
+A 35 101 nodes
+B 35 112 supports 389 leaves
+D 35 126 supports 474 leaves
+A 36 103 nodes
+B 36 115 supports 319 leaves
+D 36 129 supports 424 leaves
+A 37 95 nodes
+B 37 118 supports 274 leaves
+D 37 132 supports 349 leaves
+A 38 97 nodes
+B 38 121 supports 232 leaves
+D 38 135 supports 319 leaves
+A 39 97 nodes
+B 39 124 supports 196 leaves
+D 39 138 supports 288 leaves

@@ -1,0 +1,10 @@
+G2 rank 2 variance 1/3
+F4 rank 4 variance 1/2
+E6 rank 6 variance 8/9
+E7 rank 7 variance 3/4
+E8 rank 8 variance 1/2
+E8 worst of two positions, each support ['3/5', '2/5', '3/5', '2/5', '5/12', '2/3', '3/4', '2/3', '5/12']
+0 affine E8 factors, variance >= 15/4 required < 3657/1000
+1 affine E8 factors, variance >= 95/28 required < 6657/2000
+2 affine E8 factors, variance >= 85/28 required < 3
+three E8 factors, max H < 1657/500 threshold 13/10 minimum loss 6/5

@@ -1,0 +1,3 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 Counter({'all': 3, 'low': 1}) total removed 4 remaining 39 trees 17 nodes 663
+22 Counter({'all': 55, 'ordinary': 1}) total removed 56 remaining 226 trees 146 nodes 1996

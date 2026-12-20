@@ -1,0 +1,60 @@
+two E8, supports and 436 interval tests OK
+ideal 31 5278427 2202 78 pair excluded 7/3
+ideal 32 7668916 1626 66 pair excluded 9/4
+ideal 33 11097503 1158 51 pair excluded 2
+24 331969 13101 747 130 ideal residues
+25 502237 10559 548 50 ideal residues
+26 753223 8223 422 8 ideal residues
+27 1125004 6272 336 3 ideal residues
+28 1667960 4768 234 0 ideal residues
+29 2462621 3638 147 0 ideal residues
+30 3612826 2838 97 0 ideal residues
+24 connected A 225
+B24 enumerated 432 listed 79 compatible subsets 30994
+ proofs [('all', 15), ('base', 507), ('integer', 727), ('keep', 14), ('one', 91), ('split', 626)]
+ survivors 14 [('c3', 11), ('c4', 2), ('c5', 1)]
+D24 enumerated 502 listed 93 compatible subsets 58654
+ proofs [('all', 70), ('base', 862), ('integer', 1255), ('keep', 76), ('one', 126), ('split', 1133)]
+ survivors 76 [('c3', 37), ('c4', 13), ('c5', 26)]
+25 connected A 209
+B25 enumerated 450 listed 82 compatible subsets 45535
+ proofs [('all', 9), ('base', 446), ('integer', 626), ('keep', 11), ('one', 68), ('split', 533)]
+ survivors 11 [('c3', 9), ('c4', 1), ('c5', 1)]
+D25 enumerated 520 listed 96 compatible subsets 86424
+ proofs [('all', 43), ('base', 665), ('integer', 968), ('keep', 52), ('one', 98), ('split', 857)]
+ survivors 52 [('c3', 38), ('c4', 7), ('c5', 7)]
+26 connected A 139
+B26 enumerated 468 listed 85 compatible subsets 67408
+ proofs [('all', 7), ('base', 411), ('integer', 551), ('keep', 9), ('one', 51), ('split', 477)]
+ survivors 9 [('c3', 8), ('c4', 1)]
+D26 enumerated 538 listed 99 compatible subsets 125375
+ proofs [('all', 25), ('base', 523), ('integer', 788), ('keep', 47), ('one', 102), ('split', 696)]
+ survivors 47 [('c3', 31), ('c4', 9), ('c5', 7)]
+27 connected A 129
+B27 enumerated 486 listed 88 compatible subsets 99544
+ proofs [('all', 10), ('base', 425), ('integer', 562), ('keep', 5), ('one', 48), ('split', 487)]
+ survivors 5 [('c3', 5)]
+D27 enumerated 556 listed 102 compatible subsets 186582
+ proofs [('all', 54), ('base', 515), ('integer', 775), ('keep', 19), ('one', 77), ('split', 664)]
+ survivors 19 [('c3', 19)]
+28 connected A 117
+B28 enumerated 504 listed 91 compatible subsets 144861
+ proofs [('all', 10), ('base', 419), ('integer', 522), ('keep', 1), ('one', 32), ('split', 461)]
+ survivors 1 [('c3', 1)]
+D28 enumerated 574 listed 105 compatible subsets 268098
+ proofs [('all', 43), ('base', 521), ('integer', 708), ('keep', 9), ('one', 61), ('split', 633)]
+ survivors 9 [('c3', 9)]
+29 connected A 119
+B29 enumerated 522 listed 94 compatible subsets 211934
+ proofs [('all', 2), ('base', 382), ('integer', 452), ('keep', 1), ('one', 27), ('split', 411)]
+ survivors 1 [('c3', 1)]
+D29 enumerated 592 listed 108 compatible subsets 393241
+ proofs [('all', 40), ('base', 499), ('integer', 613), ('keep', 3), ('one', 29), ('split', 570)]
+ survivors 3 [('c3', 3)]
+30 connected A 119
+B30 enumerated 540 listed 97 compatible subsets 307188
+ proofs [('all', 1), ('base', 336), ('integer', 401), ('one', 22), ('split', 358)]
+ survivors 0 []
+D30 enumerated 610 listed 111 compatible subsets 570273
+ proofs [('all', 16), ('base', 395), ('integer', 475), ('one', 26), ('split', 436)]
+ survivors 0 []

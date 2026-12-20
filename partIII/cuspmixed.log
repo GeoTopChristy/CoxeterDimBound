@@ -1,0 +1,11 @@
+E7 rank 7 variance 3/4
+E8 rank 8 variance 1/2
+E7 rank 7 variance 3/4
+7,8 bounds 5/6 171/100 minimum excess millionths 7521
+7,8 bounds 8/9 7/4 minimum excess millionths 96040
+7,8 bounds 1 79/40 minimum excess millionths 224743
+22 [('777', 1), ('78', 67), ('only 7', 233)]
+23 [('778', 1), ('78', 103), ('only 7', 118)]
+24 [('78', 11)]
+25 [('78', 3)]
+26 []

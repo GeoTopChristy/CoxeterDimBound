@@ -1,0 +1,6 @@
+X8 longer alternative [('conflicts', 256), ('leaves', 5), ('splits', 4)]
+rank 25 short X8 and three specials 566190478 1009009742
+rank 25 [('assignments', 726), ('removed1', 52), ('removed2', 8), ('removed3', 1)] least surplus outside pair 69472
+rank 24 [('assignments', 863), ('removed1', 123), ('removed2', 18)] least surplus outside pair 69472
+rank 23 [('assignments', 832), ('removed1', 274), ('removed2', 37)] least surplus outside pair 119994
+rank 22 [('assignments', 961), ('removed1', 503), ('removed2', 25)] least surplus outside pair 17500

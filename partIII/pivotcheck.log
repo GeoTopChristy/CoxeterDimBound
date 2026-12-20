@@ -1,0 +1,16 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+23 Counter({'all': 3, 'low': 1}) total removed 4 remaining 39 trees 17 nodes 663
+22 Counter({'all': 55, 'ordinary': 1}) total removed 56 remaining 226 trees 146 nodes 1996
+exterior: 74 types, 888 positions, 197 contact intervals
+B22+A1 15 Counter({'finite': 11, 'ideal2': 4}) [1563, 738, 51, 0]
+B22+a1 44 Counter({'finite': 40, 'half': 4}) [9138, 4314, 277, 0]
+D22+A1 40 Counter({'finite': 17, 'ideal1': 12, 'ideal2': 6, 'spin': 3, 'ideal3': 2}) [3014, 1411, 116, 0]
+D22+a1 55 Counter({'finite': 35, 'spin': 16, 'half': 4}) [12571, 5914, 399, 0]
+23 remaining 37
+B21+A1 17 Counter({'finite': 12, 'ideal2': 5}) [2071, 955, 89, 0]
+D21+A1 53 Counter({'finite': 21, 'ideal1': 13, 'spin': 9, 'ideal2': 7, 'ideal3': 2, 'prior': 1}) [5131, 2371, 221, 0]
+22 remaining 224
+exterior: 74 types, 888 positions, 197 contact intervals
+first root 19 [193, 87, 19, 0]
+second root cases 37 minimum / 1e12 1000264003498 case 8 remaining 35
+{'pairs': 37565, 'spin': 367} {'pure rays': 107, 'points': 4071, 'double': 2788, 'tangent': 135, 'mixed rays': 46}

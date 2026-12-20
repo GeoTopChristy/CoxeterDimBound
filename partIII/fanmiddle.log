@@ -1,0 +1,6 @@
+E8 rank 8 variance 1/2
+26 earlier 0 middle 499 removed [('c3', 17), ('c4', 10), ('c5', 7)] passed on 0 least x1e12 1000054579870
+25 earlier 0 middle 674 removed [('c3', 26), ('c4', 8), ('c5', 8)] passed on 21 least x1e12 1000050626320
+24 earlier 0 middle 669 removed [('c3', 15), ('c4', 15), ('c5', 27)] passed on 29 least x1e12 1000070279727
+23 earlier 314 middle 333 removed [('c3', 12), ('c4', 12), ('c5', 8)] passed on 57 least x1e12 1000003847490
+22 earlier 315 middle 221 removed [('c3', 10), ('c4', 15), ('c5', 9)] passed on 107 least x1e12 1000051283124

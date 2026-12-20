@@ -1,0 +1,5 @@
+26 input Counter({'c3': 17, 'c4': 10, 'c5': 7}) tests 499 open Counter() total remaining 0
+25 input Counter({'c3': 47, 'c4': 8, 'c5': 8}) tests 674 open Counter({'c3': 21}) total remaining 21
+24 input Counter({'c3': 44, 'c5': 27, 'c4': 15}) tests 669 open Counter({'c3': 29}) total remaining 29
+23 input Counter({'c3': 51, 'c4': 26, 'c5': 8, 'other': 4}) tests 333 open Counter({'c3': 39, 'c4': 14, 'other': 4}) total remaining 57
+22 input Counter({'c3': 57, 'c4': 36, 'other': 31, 'c5': 17}) tests 221 open Counter({'c3': 47, 'other': 31, 'c4': 21, 'c5': 8}) total remaining 107

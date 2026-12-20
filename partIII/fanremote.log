@@ -1,0 +1,11 @@
+B29 c3 1 first tests 4 kept 0 second tests 0 least x1e12 1002771709363
+D29 c3 3 first tests 15 kept 0 second tests 0 least x1e12 1000384080346
+B28 c3 1 first tests 4 kept 0 second tests 0 least x1e12 1003419847066
+D28 c3 9 first tests 50 kept 0 second tests 0 least x1e12 1000367087756
+B27 c3 5 first tests 20 kept 1 second tests 4 least x1e12 1000312944204
+D27 c3 19 first tests 95 kept 3 second tests 15 least x1e12 1000057327132
+B26 c3 8 first tests 16 kept 5 second tests 0 least x1e12 1000205729608
+D26 c3 31 first tests 135 kept 12 second tests 0 least x1e12 1000053276120
+B24 c3 11 first tests 0 kept 11 second tests 0 least x1e12 None
+D24 c3 37 first tests 70 kept 33 second tests 0 least x1e12 1000088616163
+total [('c3', 125), ('first', 409), ('second', 19)]

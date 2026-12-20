@@ -1,0 +1,9 @@
+exterior: 74 types, 888 positions, 197 contact intervals
+rank 17 cases 9 vertices 18 tangent 1 spin 2 floor 816831281
+rank 18 cases 5 vertices 15 tangent 0 spin 1 floor 873064676
+rank 19 cases 5 vertices 14 tangent 0 spin 1 floor 886667114
+rank 20 cases 5 vertices 12 tangent 0 spin 1 floor 884156818
+rank 21 cases 5 vertices 14 tangent 0 spin 1 floor 883187772
+23 truss 60 [('extra', 144), ('nodes', 3708), ('ordinary', 1722), ('outside_removed', 98), ('pairs', 43098), ('tangent', 27), ('trees', 24)]
+22 truss 305 [('extra', 168), ('nodes', 5961), ('ordinary', 2837), ('outside_removed', 263), ('pairs', 82042), ('tangent', 69), ('trees', 49)]
+raw coordinate checks [('double', 2504), ('mixed rays', 51), ('points', 4052), ('pure rays', 138), ('tangent', 213)]

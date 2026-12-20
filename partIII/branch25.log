@@ -1,0 +1,7 @@
+second [('D12', 29), ('D16', 25), ('D17', 87), ('a10', 78), ('a11', 11), ('all', 218), ('d10', 113), ('d11', 15), ('low', 33)]
+trees 488 nodes 5078 [('active', 41758), ('cases', 157685), ('leaves', 2783), ('outside_removed', 5009), ('pairs', 176913), ('splits', 2295), ('tangent', 510), ('trees', 488)]
+trees 1 nodes 9 [('active', 68), ('cases', 253), ('leaves', 5), ('pairs', 252), ('splits', 4), ('trees', 1)]
+trees 13 nodes 1033 [('active', 834), ('cases', 3135), ('forced conflict', 1133), ('leaves', 523), ('outside_removed', 18), ('pairs', 16685), ('splits', 510), ('tangent', 31), ('trees', 13)]
+trees 50 nodes 642 [('active', 1634), ('cases', 7516), ('leaves', 346), ('outside_removed', 12), ('pairs', 6875), ('splits', 296), ('tangent', 8), ('trees', 50)]
+trees 12 nodes 196 [('active', 573), ('cases', 2429), ('leaves', 104), ('outside_removed', 38), ('pairs', 3417), ('splits', 92), ('tangent', 1), ('trees', 12)]
+trees 31 nodes 109 [('active', 1483), ('cases', 5884), ('leaves', 70), ('outside_removed', 71), ('pairs', 1723), ('splits', 39), ('trees', 31)]

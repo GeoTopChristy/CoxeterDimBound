@@ -1,0 +1,5 @@
+three E8 blocks, lower x 10^8: 100900803
+25 26 23 removed ['E8+E8+E8+A1', 'E8+E8+A7+A2', 'E8+E8+E7+A2']
+24 47 42 removed ['E8+E8+D6+A2', 'E8+A7+A7+A2', 'E8+E7+A7+A2', 'E8+E7+E7+A2', 'E8+E8+E8']
+23 81 76 removed ['E8+E8+D6+A1', 'E8+E8+E6+A1', 'E8+E8+A5+A2', 'E8+E8+D5+A2', 'E8+E7+D6+A2']
+22 135 128 removed ['E8+E7+D6+A1', 'E8+E7+E6+A1', 'E8+E7+A5+A2', 'E8+E7+D5+A2', 'D9+E8+D5', 'E8+E8+D6', 'E8+E8+E6']

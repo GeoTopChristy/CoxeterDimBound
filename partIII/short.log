@@ -1,0 +1,4 @@
+E 10 supports, retained []
+F 14 supports, retained [(((4, 3),), Fraction(0, 1), Fraction(0, 1), 100, 100), (((4, 4),), Fraction(0, 1), Fraction(0, 1), 160, 200), (((0, 4),), Fraction(0, 1), Fraction(0, 1), 100, 100)]
+22 [('E6', 24), ('F4', 47)] F4 radius cases below variance cutoff 56 remaining 48
+23 [('E6', 14), ('F4', 9)] F4 radius cases below variance cutoff 10 remaining 23

@@ -1,0 +1,2 @@
+23 in 235 cases Counter({'left': 165, 'two': 47, 'swap': 16, 'one': 7}) out 165
+22 in 970 cases Counter({'left': 587, 'two': 301, 'one': 44, 'swap': 35, 'wide': 3}) out 590

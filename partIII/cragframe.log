@@ -1,0 +1,15 @@
+right B9 two completions
+right D9 two completions
+right B7 two completions
+right B5 two completions
+right D5 two completions
+second cusp B5 two completions
+second cusp D5 two completions
+left D16 height 1 new radius squared 1
+left D12 height 1 new radius squared 1
+left D20 height 1 new radius squared 1
+left D14 height 2 new radius squared 1/4
+left B14 height 2 new radius squared 1/2
+left D16 height 2 new radius squared 1/4
+left B16 height 2 new radius squared 1/2
+step at 20 and two unit-sphere transitions checked
